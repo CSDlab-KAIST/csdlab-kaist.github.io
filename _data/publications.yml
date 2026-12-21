@@ -51,6 +51,21 @@ papers:
     award: ""
     link: ""
 
+  - title: "Distribution-Aware Decision-Focused Learning under Objective and Constraint Uncertainty"
+    author: "Im, J. and Lee, T."
+    venue: "2026 KIIE Annual Fall Conference"
+    month: "December 04"
+    year: 2026
+    yearS: "2026.1204"
+    location: "Busan, Korea"
+    topics:
+    type: conference-presentations
+    materials:
+      - label:
+        url:
+    award: ""
+    link: "https://kiie.org/Upload/Board/261126_%EB%8C%80%ED%95%9C%EC%82%B0%EC%97%85%EA%B3%B5%ED%95%99%ED%9A%8C_2026%20%EC%B6%94%EA%B3%84%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81_%EB%82%B4%EC%A7%80-%EC%B5%9C%EC%A2%85%EC%95%88.pdf"
+
   - title: "Reward Agent-Guided Deep Reinforcement Learning Framework for Dynamic Control Group Selection and Policy Design in Partially Controllable Multi-Agent Systems"
     author: "Son, J., Park, K., and Lee, T."
     venue: "2026 INFORMS Annual Meeting"
