@@ -96,6 +96,21 @@ papers:
     award: ""
     link: ""
 
+  - title: "데이터 기반 감염병 시나리오 생성 프레임워크"
+    author: "Kim, M., Kim, J., Bae, J., and Lee, T."
+    venue: "2026 Korean Society for Preventive Medicine Annual Fall Conference"
+    month: "October 22"
+    year: 2026
+    yearS: "2026.1022"
+    location: "Gyeongju, Korea"
+    topics:
+    type: conference-presentations
+    materials:
+      - label:
+        url:
+    award: ""
+    link: "https://kspm.medistaff.co.kr/detailed-program"
+
   - title: "Optimal social distancing policy incorporating compliance of individuals"
     author: "Shin, H. and Lee, T."
     venue: "Socio-Economic Planning Sciences"
