@@ -15,8 +15,8 @@ types:
   - Journal
   - Conference Proceedings
   - Conference Presentations
+  - Poster
 #  - workshop
-#  - poster
 #  - book
 
 
@@ -1118,7 +1118,7 @@ papers:
     link: "https://ieeexplore.ieee.org/abstract/document/7408252/"
 
   - title: "A structured approach for constructing high fidelity ED simulation"
-    author: "Lee, W., Shin, K., Lee, H-R., Shin, H., Lee, T."
+    author: "Lee, W., Shin, K., Lee, H-R., ., Lee, T."
     venue: "2016 Winter Simulation Conference"
     month: December 12
     year: 2016
@@ -1148,7 +1148,7 @@ papers:
     link: "https://ieeexplore.ieee.org/abstract/document/7822238/"
 
   - title: "A choice model for estimating realized accessibility: case study for obstetrics care in Korea"
-    author: "Hwang, K., Jang, H., Lee, T., Kim, M., Shin, H., and Lee, T."
+    author: "Hwang, K., Jang, H., Lee, T., Kim, M., ., and Lee, T."
     venue: "3rd International Conference on Health Care Systems Engineering"
     month: May 30
     year: 2017
@@ -1163,7 +1163,7 @@ papers:
     link: "https://link.springer.com/chapter/10.1007/978-3-319-66146-9_7"
 
   - title: "A Location Problem for Medically Under-served Areas in Korea"
-    author: "Jang, H., Hwang, K., Lee, T., Kim, M., Shin, H., and Lee, T."
+    author: "Jang, H., Hwang, K., Lee, T., Kim, M., ., and Lee, T."
     venue: "3rd International Conference on Health Care Systems Engineering"
     month: May 30
     year: 2017
@@ -1208,7 +1208,7 @@ papers:
     link: "https://www.tandfonline.com/doi/abs/10.3109/10903127.2010.497895"
 
   - title: "Design of an agent-based NCW modeling system"
-    author: "Park, S., Shin, H., Lee, T., and Choi, B."
+    author: "Park, S., ., Lee, T., and Choi, B."
     venue: "Journal of the Korean Society for Simulation"
     month: December
     year: 2010
@@ -1523,7 +1523,7 @@ papers:
     link: "http://www.sciencedirect.com/science/article/pii/S0305054815000192"
 
   - title: "Combining syndromic surveillance and ILI data using particle filter for epidemic state estimation"
-    author: "Lee, T. and Shin, H."
+    author: "Lee, T. and ."
     venue: "Flexible Services and Manufacturing Journal"
     month: June
     year: 2016
@@ -1643,7 +1643,7 @@ papers:
     link: ""
 
   - title: "Optimization problem to find location of designated landing and taking-off areas in low altitude UAS Traffic Management system"
-    author: "Lee, H.-R., Kim, T., Shin, H., and Lee, T."
+    author: "Lee, H.-R., Kim, T., ., and Lee, T."
     venue: "2018 KIIE Annual Spring Conference"
     month: April 4-7
     year: 2018
@@ -2789,7 +2789,7 @@ papers:
   - title: "From Feasible to Valuable Infeasible: a Dual-Population Framework for Healthcare Districting"
     author: "Kim, H. and Lee, T."
     venue: "2026 INFORMS Healthcare Conference"
-    month: July 28
+    month: July
     year: 2026
     yearS: 2026.0728
     location: Raleigh, NC, USA
@@ -2816,4 +2816,63 @@ papers:
     award: ""
     link: "https://doi.org/10.1016/j.seps.2026.102577"
 
-    
+  - title: "Structured Representations of Response Heterogeneity with Modular Finite Mixture Regression"
+    author: "Kim, J. and Lee, T."
+    venue: "INFORMS Annual Meeting 2026"
+    month: November
+    year: 2026
+    yearS: 2026.1101
+    location: San Francisco, USA
+    topics:
+    type: conference-presentations
+    materials:
+      - label:
+        url:
+    award: ""
+    link: ""
+
+  - title: "Reward Agent-Guided Deep Reinforcement Learning Framework for Dynamic Control Group Selection and Policy Design in Partially Controllable Multi-Agent Systems"
+    author: "Son, J., Park, K, and Lee, T."
+    venue: "INFORMS Annual Meeting 2026"
+    month: November
+    year: 2026
+    yearS: 2026.1102
+    location: San Francisco, USA
+    topics:
+    type: conference-presentations
+    materials:
+      - label:
+        url:
+    award: ""
+    link: ""
+
+  - title: "Semi-Mechanistic Epidemic Scenario Generation with Empirical Temporal Dynamics"
+    author: "Kim, M., Kim, J., Bae, J., and Lee, T."
+    venue: "2026 Winter Simulation Conference"
+    month: December
+    year: 2026
+    yearS: 2026.1206
+    location: Glasgow, Scotland, UK
+    topics:
+    type: conference-presentations
+    materials:
+      - label:
+        url:
+    award: ""
+    link: ""
+
+  - title: "Influence of regional factors on patient concentration problem of South Korea"
+    author: "Kim, J., Lee, T., and Lee, J.-S."
+    venue: "BMC Health Services Research"
+    month: December
+    year: 2026
+    yearS: 2026.1216
+    location:
+    topics:
+    type: journal
+    materials:
+      - label:
+        url:
+    award: ""
+    link: "https://doi.org/10.1186/s12913-026-16223-1"
+
