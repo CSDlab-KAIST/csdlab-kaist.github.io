@@ -34,9 +34,9 @@ papers:
       - label:
         url:
     award: ""
-    link: "https://doi.org/10.1186/s12913-026-16223-1"
+    link:
 
-  - title: "Semi-Mechanistic Epidemic Scenario Generation with Empirical Temporal Dynamics"
+  - title: "Semi-Mechanistic Epidemic Scenario Projection with Empirical Temporal Dynamics"
     author: "Kim, M., Kim, J., Bae, J., and Lee, T."
     venue: "2026 Winter Simulation Conference"
     month: "December"
